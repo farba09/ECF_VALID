@@ -10,7 +10,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @Data
 @Builder
-public class TravellogDtoResponse {
+public class TravelLogDtoResponse {
     private long id;
     private double distanceKm;
     private String mode;

@@ -5,7 +5,7 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.example.environement.dto.specie.SpecieDtoResponse;
-import org.example.environement.dto.travellogs.TravellogDtoResponse;
+import org.example.environement.dto.travellogs.TravelLogDtoResponse;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -22,6 +22,6 @@ public class ObservationDtoResponse {
     private LocalDate observationDate;
     private String comment;
     private SpecieDtoResponse specie;
-    private List<TravellogDtoResponse> travellogs;
+    private List<TravelLogDtoResponse> travellogs;
 
 }

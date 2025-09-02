@@ -35,7 +35,7 @@ public class Observation {
     private Specie specie;
 
     @OneToMany(mappedBy = "observation", cascade = CascadeType.ALL,fetch = FetchType.EAGER)
-    private List<Travellog> travellogs;
+    private List<TravelLog> travelLogs;
 
 
     public ObservationDtoResponse entityToDto (){
@@ -48,7 +48,7 @@ public class Observation {
                 .observationDate(this.getObservationDate())
                 .comment(this.getComment())
                 .specie(this.getSpecie().entityToDto())
-                .travellogs(this.getTravellogs().stream().map(Travellog::entityToDto).collect(Collectors.toList()))
+                .travellogs(this.getTravelLogs().stream().map(TravelLog::entityToDto).collect(Collectors.toList()))
                 .build();
     }
 }
